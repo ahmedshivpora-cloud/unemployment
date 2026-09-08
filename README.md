@@ -12,12 +12,33 @@ A man without work is not also being respected by anyone in todays world. Educat
 India is the world second largest populated country after china. At current the population of india is 1.4 billion people which account 18% of the total population of the world. The problem of unemployment is very critical around the globe so it is india, so it is j&k.
 
                                                           Solution
-The solution for unemployemment is of course to create new jobs usually and create a healthy economic growth rate of 2-3 percent is very enough to create 150,000 jobs in order to prevent high rate of unemployment. The other step to control the population should be taken by the government. As increase in the population leads main to increase in labour supply and it will create shortage of unemployement opportunities.
-To also resolve this issue, The best solution is that we should build small scale industries and they should be capable of generating employement with low investement. The investement is low in small scale industries as compared to the big industries.
-Another measure is to improve the infrastructure facilities in rural areas. They can make the best services like they can make better like health, Education, system, they can extends roads, they can extend better electricity and also the better housing etc. With these local resources the employement can be generated. With this help this will increase the better job opportunities activities and with employement will generate in other sectors and  also in agfriculture activities and with this you know this will reduce the unemployement.
-By giving more importance to labour techniques for better production the problem of unemployement can be solved. This could be only possible through employement oriented planning.
+To find a practical solutions to unemployment, I will first conduct a survey of around 20-30 unemployed people in my locality. The purpose of the survey will be to understand their background and identify the main reason why they are not unable to find any jobs.
+
+I will collect information such as
+
+1, Educational qualification
+2, Skills and technical knowledge
+3, Work experience
+4, Location
+5, Type of job they are looking for
+6, Expected salary
+7, Weather they know how to use a computer
+8, English communication skills
+8, Main reason of not getting jobs
+
+After collecting the data, I will analyz it to identify common problems. For example, If many people have the required  education but are missing jobs because of poor English communication or lack of computer skills, then these can be identifed as important skills gaps.
+
+1 If a person has poor english communication skills, they can be guided towards English speaking and communication courses.
+2 If a person lacks computer knowledge, they can be provided with basic computer and digital training skills.
+3 If a person has the required education and skills but cannot find jobs in thier locality, suitable jobs opportunities from nearby can be suggested.
+4 If a person has skills but lacks work  experience , interships or entry level jobs can be recommneded.
+5 If a person is looking for a specific type of job, job opportunities matching their education, skills, experience  and location can be sugggested
 Most employement related schemes were introduced under fifth five year plan to solve the problem of unemployement.
-1 Mahatma Ghandhi Nstional Rural Employement Gurantee ACT(MNREGA):
+
+In the future, this solution could be developed into the job recommendation system. Unemployed person could enter thier education, skills, experience and preferred job type and location. The system could then suggested suitable job opportunities based on thier profile.
+
+1 Mahatma Ghandhi Nstional Rural Employement Gurantee ACT(MNREGA)
+
    It was introduce in 2nd October 2009, it was for the to provide the job opportunity to at-
    -least one member of family for 100 days  in a year aso reservation was also provide to 
     Females under this Schemes.
